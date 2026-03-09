@@ -40,4 +40,9 @@ public class ProductController {
     public void delete(@PathVariable Long id) {
         service.delete(id);
     }
+
+    @GetMapping("/categories")
+    public List<String> categories() {
+        return service.findCategories();
+    }
 }

@@ -44,7 +44,12 @@ public class ProductService {
         existing.setDescription(updated.getDescription());
         existing.setYoutubeIds(updated.getYoutubeIds());
         existing.setTags(updated.getTags());
+        existing.setCategory(updated.getCategory());
         return repository.save(existing);
+    }
+
+    public List<String> findCategories() {
+        return repository.findDistinctCategories();
     }
 
     @Transactional

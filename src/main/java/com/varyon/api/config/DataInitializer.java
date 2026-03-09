@@ -43,6 +43,7 @@ public class DataInitializer {
                     ))
                     .youtubeIds(List.of("AZkEf0M0UGc", "dQw4w9WgXcQ"))
                     .tags(List.of("smartphone", "samsung", "celular", "android"))
+                    .category("Eletrônicos")
                     .build(),
 
                 Product.builder()
@@ -59,6 +60,7 @@ public class DataInitializer {
                     ))
                     .youtubeIds(List.of("dQw4w9WgXcQ"))
                     .tags(List.of("brinquedo", "rc", "carro", "offroad"))
+                    .category("Brinquedos")
                     .build(),
 
                 Product.builder()
@@ -75,6 +77,7 @@ public class DataInitializer {
                     ))
                     .youtubeIds(List.of("AZkEf0M0UGc"))
                     .tags(List.of("auriculares", "fone", "bluetooth", "audio"))
+                    .category("Eletrônicos")
                     .build(),
 
                 Product.builder()
@@ -91,6 +94,7 @@ public class DataInitializer {
                     ))
                     .youtubeIds(List.of("dQw4w9WgXcQ", "AZkEf0M0UGc"))
                     .tags(List.of("tablet", "xiaomi", "android", "tela grande"))
+                    .category("Eletrônicos")
                     .build()
             ));
 

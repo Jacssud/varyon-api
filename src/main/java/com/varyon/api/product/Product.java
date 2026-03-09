@@ -67,4 +67,7 @@ public class Product {
     @Column(name = "tag")
     @Builder.Default
     private List<String> tags = new ArrayList<>();
+
+    @Column
+    private String category;
 }

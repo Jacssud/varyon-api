@@ -18,4 +18,9 @@ public interface ProductRepository extends JpaRepository<Product, Long> {
     List<Product> search(@Param("query") String query);
 
     List<Product> findByStore(StoreType store);
+
+    List<Product> findByCategory(String category);
+
+    @Query("SELECT DISTINCT p.category FROM Product p WHERE p.category IS NOT NULL ORDER BY p.category")
+    List<String> findDistinctCategories();
 }
