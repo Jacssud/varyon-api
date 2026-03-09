@@ -1,0 +1,12 @@
+spring:
+  profiles:
+    active: dev
+  application:
+    name: varyon-api
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.varyon: DEBUG
